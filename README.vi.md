@@ -77,7 +77,7 @@ Ký mã miễn phí được cung cấp bởi [SignPath.io](https://signpath.io)
 - **Những gì được ký kết:** chỉ có quan chức `Flipt.exe` mà GitHub Actions xây dựng từ kho lưu trữ này khi `v*` thẻ được đẩy (xem `.github/workflows/release.yml`). Các bản dựng từ nhánh, nhánh hoặc máy cục bộ không bao giờ được ký.
 - **Vai trò nhóm:** người cam kết, người đánh giá và người phê duyệt mọi yêu cầu ký kết — [@sailxx](https://github.com/sailxx). Cần có xác thực hai yếu tố cho tài khoản GitHub và SignPath.
 - **Sự riêng tư:** chương trình này sẽ không chuyển bất kỳ thông tin nào đến các hệ thống nối mạng khác trừ khi được người dùng hoặc người cài đặt hoặc vận hành nó yêu cầu cụ thể.
-- **Xác minh:** Ngoài chữ ký, mọi bản phát hành đều có tệp SHA -256 và chứng thực xuất xứ bản dựng GitHub (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Xác minh:** Ngoài chữ ký, mọi bản phát hành đều có tệp SHA -256 và chứng thực xuất xứ bản dựng GitHub ([verification instructions](README.md#verify-build)).
 
 ## Giấy phép
 

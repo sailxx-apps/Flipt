@@ -77,7 +77,7 @@ Síniú cód saor in aisce arna sholáthar ag [ComharthaPath.io](https://signpat
 - **Cad atá sínithe:** ach an t-oifigeach `Flipt.exe` a thógann GitHub Actions ón stór seo nuair a `v*` tá clib á bhrú (féach `.github/workflows/release.yml`). Ní shínítear riamh foirgnimh as forcanna, brainsí nó meaisíní áitiúla.
 - **Róil foirne:** coiste, athbhreithneoir agus formheastóir gach iarratais sínithe — [@sailxx](https://github.com/sailxx). Tá fíordheimhniú dhá fhachtóir riachtanach do na cuntais GitHub agus SignPath.
 - **Príobháideacht:** ní aistreoidh an clár seo aon fhaisnéis go córais líonraithe eile mura n-iarrann an t-úsáideoir nó an duine a shuiteáil nó a oibríonn é go sonrach é.
-- **Fíorú:** seachas an síniú, tá comhad SHA -256 agus fianú foinse tógála GitHub ag gabháil le gach eisiúint (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Fíorú:** seachas an síniú, tá comhad SHA -256 agus fianú foinse tógála GitHub ag gabháil le gach eisiúint ([verification instructions](README.md#verify-build)).
 
 ## Ceadúnas
 

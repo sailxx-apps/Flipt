@@ -77,7 +77,7 @@ Penandatanganan kode gratis disediakan oleh [SignPath.io](https://signpath.io), 
 - **Apa yang ditandatangani:** hanya pejabatnya `Flipt.exe` yang GitHub Actions buat dari repositori ini ketika a `v*` tag didorong (lihat `.github/workflows/release.yml`). Pembuatan dari fork, cabang, atau mesin lokal tidak pernah ditandatangani.
 - **Peran tim:** committer, reviewer dan pemberi persetujuan setiap permintaan penandatanganan — [@sailxx](https://github.com/sailxx). Otentikasi dua faktor diperlukan untuk akun GitHub dan SignPath.
 - **Pribadi:** program ini tidak akan mentransfer informasi apa pun ke sistem jaringan lain kecuali diminta secara khusus oleh pengguna atau orang yang menginstal atau mengoperasikannya.
-- **Verifikasi:** selain tanda tangan, setiap rilis membawa file SHA -256 dan pengesahan asal build GitHub (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Verifikasi:** selain tanda tangan, setiap rilis membawa file SHA -256 dan pengesahan asal build GitHub ([verification instructions](README.md#verify-build)).
 
 ## Lisensi
 

@@ -77,7 +77,7 @@ C# 컴파일러는 Windows와 함께 제공되므로 설치할 필요가 없습�
 - **서명된 내용:** 오직 공식 `Flipt.exe` GitHub Actions가 이 저장소에서 빌드되는 경우 `v*` 태그가 푸시되었습니다(참조: `.github/workflows/release.yml`). 포크, 분기 또는 로컬 컴퓨터의 빌드는 서명되지 않습니다.
 - **팀 역할:** 모든 서명 요청의 커미터, 검토자 및 승인자 — [@sailxx](https://github.com/sailxx). GitHub 및 SignPath 계정에는 2단계 인증이 필요합니다.
 - **은둔:** 이 프로그램은 사용자나 프로그램을 설치하거나 운영하는 사람이 특별히 요청하지 않는 한 어떤 정보도 다른 네트워크 시스템으로 전송하지 않습니다.
-- **확인:** 서명 외에도 모든 릴리스에는 SHA -256 파일과 GitHub 빌드 출처 증명이 포함됩니다. (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **확인:** 서명 외에도 모든 릴리스에는 SHA -256 파일과 GitHub 빌드 출처 증명이 포함됩니다. ([verification instructions](README.md#verify-build)).
 
 ## 특허
 

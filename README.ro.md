@@ -77,7 +77,7 @@ Semnarea codului gratuit oferită de [SignPath.io](https://signpath.io), certifi
 - **Ce este semnat:** doar oficialul `Flipt.exe` pe care GitHub Actions îl construiește din acest depozit atunci când a `v*` eticheta este împinsă (vezi `.github/workflows/release.yml`). Construcțiile din furci, ramuri sau mașini locale nu sunt niciodată semnate.
 - **Roluri în echipă:** committer, examinator și aprobator al fiecărei cereri de semnare — [@sailxx](https://github.com/sailxx). Este necesară autentificarea în doi factori pentru conturile GitHub și SignPath.
 - **Confidențialitate:** acest program nu va transfera nicio informație către alte sisteme în rețea decât dacă este solicitat în mod specific de către utilizator sau persoana care îl instalează sau îl operează.
-- **Verificare:** pe lângă semnătură, fiecare lansare conține un fișier SHA -256 și o atestare de proveniență a construcției GitHub (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Verificare:** pe lângă semnătură, fiecare lansare conține un fișier SHA -256 și o atestare de proveniență a construcției GitHub ([verification instructions](README.md#verify-build)).
 
 ## Licenţă
 

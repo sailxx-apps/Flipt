@@ -77,7 +77,7 @@ C# 编译器附带 Windows — 无需安装。
 - **签署了什么:** 只有官方 `Flipt.exe` 当 GitHub Actions 从此存储库构建时 `v*` 标签被推送（参见 `.github/workflows/release.yml`)。来自分叉、分支或本地机器的构建永远不会被签名。
 - **团队角色:** 每个签名请求的提交者、审核者和批准者 — [@sailxx](https://github.com/sailxx)。 GitHub 和 SignPath 帐户需要两步身份验证。
 - **隐私:** 除非用户或安装或操作该程序的人员明确要求，否则该程序不会将任何信息传输到其他网络系统。
-- **确认:** 除了签名之外，每个版本都带有 SHA -256 文件和 GitHub 构建来源证明 (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **确认:** 除了签名之外，每个版本都带有 SHA -256 文件和 GitHub 构建来源证明 ([verification instructions](README.md#verify-build)).
 
 ## 执照
 

@@ -77,7 +77,7 @@ Bezpłatne podpisywanie kodu zapewniane przez [SignPath.io](https://signpath.io)
 - **Co jest podpisane:** tylko urzędnik `Flipt.exe` który GitHub Actions buduje z tego repozytorium, gdy a `v*` znacznik jest wciśnięty (patrz `.github/workflows/release.yml`). Kompilacje z rozwidleń, gałęzi lub maszyn lokalnych nigdy nie są podpisywane.
 - **Role zespołowe:** osoba zatwierdzająca, recenzent i osoba zatwierdzająca każdą prośbę o podpisanie — [@sailxx](https://github.com/sailxx). W przypadku kont GitHub i SignPath wymagane jest uwierzytelnianie dwuskładnikowe.
 - **Prywatność:** ten program nie będzie przesyłał żadnych informacji do innych systemów sieciowych, chyba że wyraźnie o to poprosi użytkownik lub osoba instalująca lub obsługująca ten program.
-- **Weryfikacja:** oprócz podpisu każde wydanie zawiera plik SHA -256 i poświadczenie pochodzenia wersji GitHub (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Weryfikacja:** oprócz podpisu każde wydanie zawiera plik SHA -256 i poświadczenie pochodzenia wersji GitHub ([verification instructions](README.md#verify-build)).
 
 ## Licencja
 

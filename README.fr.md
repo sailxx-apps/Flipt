@@ -77,7 +77,7 @@ Signature de code gratuite fournie par [SignPath.io](https://signpath.io), certi
 - **Ce qui est signé:** seulement le fonctionnaire `Flipt.exe` que GitHub Actions construit à partir de ce référentiel lorsqu'un `v*` la balise est poussée (voir `.github/workflows/release.yml`). Les builds à partir de forks, de branches ou de machines locales ne sont jamais signés.
 - **Rôles de l'équipe:** responsable, réviseur et approbateur de chaque demande de signature — [@sailxx](https://github.com/sailxx). Une authentification à deux facteurs est requise pour les comptes GitHub et SignPath.
 - **Confidentialité:** ce programme ne transférera aucune information vers d'autres systèmes en réseau, sauf demande expresse de l'utilisateur ou de la personne qui l'installe ou l'utilise.
-- **Vérification:** outre la signature, chaque version contient un fichier SHA -256 et une attestation de provenance de construction GitHub (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Vérification:** outre la signature, chaque version contient un fichier SHA -256 et une attestation de provenance de construction GitHub ([verification instructions](README.md#verify-build)).
 
 ## Licence
 

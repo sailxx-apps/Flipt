@@ -77,7 +77,7 @@ Bezplatné podepisování kódu poskytuje [SignPath.io](https://signpath.io), ce
 - **Co je podepsáno:** pouze úředník `Flipt.exe` které GitHub Actions sestaví z tohoto úložiště, když a `v*` značka je tlačena (viz `.github/workflows/release.yml`). Sestavení z fork, poboček nebo místních strojů se nikdy nepodepisují.
 - **Týmové role:** zadavatel, kontrolor a schvalovatel každé žádosti o podpis — [@sailxx](https://github.com/sailxx). Pro účty GitHub a SignPath je vyžadována dvoufaktorová autentizace.
 - **Soukromí:** tento program nepřenese žádné informace do jiných síťových systémů, pokud si to uživatel nebo osoba, která jej instaluje nebo obsluhuje, výslovně nevyžádá.
-- **Ověření:** kromě podpisu nese každé vydání soubor SHA -256 a osvědčení o původu sestavení GitHub (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Ověření:** kromě podpisu nese každé vydání soubor SHA -256 a osvědčení o původu sestavení GitHub ([verification instructions](README.md#verify-build)).
 
 ## Licence
 

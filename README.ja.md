@@ -77,7 +77,7 @@ C# コンパイラは Windows に同梱されており、インストールす�
 - **署名されているもの:** 公式のみ `Flipt.exe` GitHub Actions は、次のときにこのリポジトリからビルドします。 `v*` タグがプッシュされます (を参照) `.github/workflows/release.yml`)。フォーク、ブランチ、またはローカル マシンからのビルドは署名されません。
 - **チームの役割:** すべての署名リクエストのコミッター、レビューアー、承認者 — [@sailxx](https://github.com/sailxx)。 GitHub アカウントと SignPath アカウントには 2 要素認証が必要です。
 - **プライバシー:** このプログラムは、ユーザーまたはインストールまたは操作する人によって特に要求されない限り、他のネットワーク システムに情報を転送しません。
-- **検証:** 署名に加えて、すべてのリリースには SHA -256 ファイルと GitHub ビルド来歴証明書が含まれています。 (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **検証:** 署名に加えて、すべてのリリースには SHA -256 ファイルと GitHub ビルド来歴証明書が含まれています。 ([verification instructions](README.md#verify-build)).
 
 ## ライセンス
 

@@ -77,7 +77,7 @@ Kostenlose Codesignierung bereitgestellt von [SignPath.io](https://signpath.io),
 - **Was ist unterschrieben?:** nur der Beamte `Flipt.exe` dass GitHub Actions aus diesem Repository erstellt, wenn a `v*` Tag wird gepusht (siehe `.github/workflows/release.yml`). Builds von Forks, Branches oder lokalen Maschinen werden niemals signiert.
 - **Teamrollen:** Committer, Prüfer und Genehmiger jeder Signierungsanfrage — [@sailxx](https://github.com/sailxx). Für die Konten GitHub und SignPath ist eine Zwei-Faktor-Authentifizierung erforderlich.
 - **Privatsphäre:** Dieses Programm überträgt keine Informationen an andere vernetzte Systeme, es sei denn, der Benutzer oder die Person, die es installiert oder bedient, fordert dies ausdrücklich an.
-- **Überprüfung:** Neben der Signatur enthält jede Version eine SHA-256-Datei und eine GitHub-Build-Herkunftsbescheinigung (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Überprüfung:** Neben der Signatur enthält jede Version eine SHA-256-Datei und eine GitHub-Build-Herkunftsbescheinigung ([verification instructions](README.md#verify-build)).
 
 ## Lizenz
 
