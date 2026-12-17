@@ -7,7 +7,7 @@
 
 <img src="assets/readme/hero-en.svg" width="100%" alt="Flipt — a flip clock and focus timer for Windows on a pure black OLED screen">
 
-<a href="https://github.com/sailxx/Flipt/releases/latest/download/Flipt.exe"><img src="assets/readme/cta-en.svg" height="52" alt="Download for Windows"></a>
+<a href="https://github.com/sailxx-apps/Flipt/releases/latest/download/Flipt.exe"><img src="assets/readme/cta-en.svg" height="52" alt="Download for Windows"></a>
 
 </div>
 
@@ -29,7 +29,7 @@ You want to see the time big and stay focused — but the system clock is tiny a
 
 ## Install
 
-1. Download [`Flipt.exe`](https://github.com/sailxx/Flipt/releases/latest/download/Flipt.exe) and put it in a permanent folder, e.g. `%LOCALAPPDATA%\Flipt`.
+1. Download [`Flipt.exe`](https://github.com/sailxx-apps/Flipt/releases/latest/download/Flipt.exe) and put it in a permanent folder, e.g. `%LOCALAPPDATA%\Flipt`.
 2. Run it. Pin it to Start or the taskbar if you like.
 
 Requires Windows 10 or 11: .NET Framework 4.8 is built in.
@@ -39,13 +39,24 @@ Requires Windows 10 or 11: .NET Framework 4.8 is built in.
 <details>
 <summary><b>How to verify the exe was built from this code</b></summary>
 
-Every release is built by GitHub Actions from source, and GitHub signs the build provenance:
+GitHub Actions creates a signed build provenance attestation. Install and sign in to [GitHub CLI](https://cli.github.com/) before verifying.
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
+For **v1.2.3**, published before the repository moved to the organization, download the executable and its original attestation bundle, then verify the original workflow and source commit:
+
+```powershell
+gh release download v1.2.3 --repo sailxx-apps/Flipt --pattern Flipt.exe --pattern attestation.jsonl
+gh attestation verify Flipt.exe --repo sailxx/Flipt --bundle attestation.jsonl --signer-workflow sailxx/Flipt/.github/workflows/release.yml --source-ref refs/tags/v1.2.3 --source-digest 19931813de3956199682b0a5ad989449c063c011
 ```
 
-The SHA-256 checksum ships next to the exe in every release (`Flipt.exe.sha256`):
+The bundle records the original `sailxx/Flipt` identity; GitHub does not return this pre-transfer attestation through the new repository's API. The command verifies its signature and the specified build identity, rather than asserting that the old name is still the current repository owner.
+
+For releases built **after the transfer**, download `Flipt.exe` from that release and verify against the organization:
+
+```powershell
+gh attestation verify Flipt.exe --repo sailxx-apps/Flipt --signer-workflow sailxx-apps/Flipt/.github/workflows/release.yml
+```
+
+Each release also includes `Flipt.exe.sha256`. Compare its value with the output below; a checksum alone does not establish who built the file:
 
 ```powershell
 Get-FileHash .\Flipt.exe -Algorithm SHA256
@@ -56,7 +67,7 @@ Get-FileHash .\Flipt.exe -Algorithm SHA256
 ## Build from source
 
 ```bash
-git clone https://github.com/sailxx/Flipt.git
+git clone https://github.com/sailxx-apps/Flipt.git
 ```
 
 ```bash
@@ -79,7 +90,7 @@ Free code signing provided by [SignPath.io](https://signpath.io), certificate by
 - **What is signed:** only the official `Flipt.exe` that GitHub Actions builds from this repository when a `v*` tag is pushed (see `.github/workflows/release.yml`). Builds from forks, branches or local machines are never signed.
 - **Team roles:** committer, reviewer and approver of every signing request — [@sailxx](https://github.com/sailxx). Two-factor authentication is required for the GitHub and SignPath accounts.
 - **Privacy:** this program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
-- **Verification:** besides the signature, every release carries a SHA-256 file and a GitHub build provenance attestation (`gh attestation verify Flipt.exe --repo sailxx/Flipt`).
+- **Verification:** releases include a SHA-256 file and a GitHub build provenance attestation. Follow the version-specific verification instructions above.
 
 ## License
 
