@@ -41,9 +41,7 @@ Windows 10 또는 11 필요: . NET 프레임워크 4.8가 내장되어 있습니
 
 모든 릴리스는 소스에서 GitHub Actions에 의해 빌드되며 GitHub는 빌드 출처에 서명합니다.:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 SHA -256 체크섬은 모든 릴리스의 exe 옆에 제공됩니다. (`Flipt.exe.sha256`):
 

@@ -41,9 +41,7 @@
 
 يتم إنشاء كل إصدار بواسطة GitHub Actions من المصدر، ويوقع GitHub على مصدر البناء:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 يتم شحن المجموع الاختباري SHA -256 بجوار ملف exe في كل إصدار (`Flipt.exe.sha256`):
 

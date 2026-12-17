@@ -41,9 +41,7 @@
 
 Кожен випуск створено GitHub Actions із джерела, а GitHub підписує походження збірки:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Контрольна сума SHA -256 постачається поруч із exe у кожному випуску (`Flipt.exe.sha256`):
 

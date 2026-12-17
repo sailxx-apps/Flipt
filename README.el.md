@@ -41,9 +41,7 @@
 
 Κάθε έκδοση δημιουργείται από τον GitHub Actions από την πηγή και το GitHub υπογράφει την προέλευση της κατασκευής:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Το άθροισμα ελέγχου SHA -256 αποστέλλεται δίπλα στο exe σε κάθε έκδοση (`Flipt.exe.sha256`):
 

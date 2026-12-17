@@ -41,9 +41,7 @@ Requiere Windows 10 u 11: . NET Marco 4.8 integrado.
 
 Cada versión es creada por GitHub Actions desde la fuente y GitHub firma la procedencia de la compilación.:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 La suma de comprobación SHA -256 se envía junto al archivo ejecutable en cada versión. (`Flipt.exe.sha256`):
 

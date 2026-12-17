@@ -41,9 +41,7 @@ Wymaga Windows 10 lub 11: . NET Framework 4.8 jest wbudowany.
 
 Każde wydanie jest budowane przez GitHub Actions ze źródła, a GitHub podpisuje pochodzenie kompilacji:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Suma kontrolna SHA -256 jest dostarczana obok pliku exe w każdym wydaniu (`Flipt.exe.sha256`):
 

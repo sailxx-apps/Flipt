@@ -36,6 +36,7 @@ Requires Windows 10 or 11: .NET Framework 4.8 is built in.
 
 > Windows SmartScreen may warn about an unknown publisher because the file is not signed with a paid certificate. Click "More info → Run anyway", or build it yourself.
 
+<a id="verify-build"></a>
 <details>
 <summary><b>How to verify the exe was built from this code</b></summary>
 

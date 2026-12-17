@@ -41,9 +41,7 @@ Richiede Windows 10 o 11: . NET La struttura 4.8 è integrata.
 
 Ogni versione è creata da GitHub Actions dal sorgente e GitHub firma la provenienza della build:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Il checksum SHA -256 viene fornito accanto all'exe in ogni versione (`Flipt.exe.sha256`):
 

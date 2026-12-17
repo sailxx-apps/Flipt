@@ -41,9 +41,7 @@ Membutuhkan Windows 10 atau 11: . Kerangka NET 4.8 sudah terpasang.
 
 Setiap rilis dibuat oleh GitHub Actions dari sumbernya, dan GitHub menandatangani asal pembuatannya:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Checksum SHA -256 dikirimkan di sebelah exe di setiap rilis (`Flipt.exe.sha256`):
 

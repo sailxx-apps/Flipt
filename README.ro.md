@@ -41,9 +41,7 @@ Necesită Windows 10 sau 11: . Cadrul NET 4.8 este încorporat.
 
 Fiecare versiune este construită de GitHub Actions de la sursă, iar GitHub semnează proveniența construcției:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Suma de control SHA -256 se livrează lângă exe în fiecare lansare (`Flipt.exe.sha256`):
 

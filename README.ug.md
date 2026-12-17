@@ -41,9 +41,7 @@ Windows 10 ياكى 11 نى تەلەپ قىلىدۇ :. NET Framework 4.8 قۇر�
 
 ھەر بىر ئېلاننى مەنبەدىن GitHub Actions قۇرغان ، GitHub بولسا قۇرۇلۇش ئىسپاتلىرىغا ئىمزا قويغان:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 ھەر قېتىملىق تارقىتىلغاندا SHA -256 تەكشۈرۈش پاراخوتى exe نىڭ يېنىدا (`Flipt.exe.sha256`):
 

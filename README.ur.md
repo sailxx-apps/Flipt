@@ -41,9 +41,7 @@ Windows 10 یا 11 کی ضرورت ہے: . NET فریم ورک 4.8 بلٹ ان �
 
 ہر ریلیز ماخذ سے GitHub Actions کی طرف سے بنایا گیا ہے، اور GitHub تعمیر کی نشاندہی کرتا ہے:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 SHA -256 چیکسم ہر ریلیز میں exe کے ساتھ بھیجتا ہے۔ (`Flipt.exe.sha256`):
 

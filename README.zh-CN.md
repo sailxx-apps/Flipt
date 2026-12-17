@@ -41,9 +41,7 @@
 
 每个版本均由 GitHub Actions 从源代码构建，GitHub 签署构建来源:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 SHA -256 校验和在每个版本中都附在 exe 旁边 (`Flipt.exe.sha256`):
 

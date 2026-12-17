@@ -41,9 +41,7 @@ Yêu cầu Windows 10 hoặc 11: . NET Framework 4.8 được tích hợp sẵn.
 
 Mọi bản phát hành đều được GitHub Actions xây dựng từ nguồn và GitHub ký tên vào nguồn gốc bản dựng:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Tổng kiểm tra SHA -256 xuất hiện bên cạnh exe trong mỗi bản phát hành (`Flipt.exe.sha256`):
 

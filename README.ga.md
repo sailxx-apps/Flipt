@@ -41,9 +41,7 @@ Ba mhaith leat an t-am a fheiceáil mór agus fanacht dírithe - ach tá clog an
 
 Tógann GitHub Actions gach scaoileadh ón bhfoinse, agus síníonn GitHub an bunáit thógála:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Na longa seiceála SHA -256 in aice leis an exe i ngach scaoileadh (`Flipt.exe.sha256`):
 

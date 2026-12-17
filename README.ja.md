@@ -41,9 +41,7 @@ Windows 10 または 11: が必要です。 NET フレームワーク 4.8 が組
 
 すべてのリリースは GitHub Actions によってソースからビルドされ、GitHub がビルドの出所に署名します。:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 SHA -256 チェックサムは、すべてのリリースで exe の隣に同梱されます。 (`Flipt.exe.sha256`):
 

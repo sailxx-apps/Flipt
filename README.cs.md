@@ -41,9 +41,7 @@ Vyžaduje Windows 10 nebo 11: . NET Framework 4.8 je vestavěný.
 
 Každá verze je sestavena GitHub Actions ze zdroje a GitHub podepisuje původ sestavení:
 
-```bash
-gh attestation verify Flipt.exe --repo sailxx/Flipt
-```
+[Build provenance verification instructions](README.md#verify-build).
 
 Kontrolní součet SHA -256 se dodává vedle exe v každém vydání (`Flipt.exe.sha256`):
 
